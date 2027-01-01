@@ -112,7 +112,7 @@ Aby dodać trzeci zegar, utwórz plik z tymi funkcjami i dopisz jego nazwę do `
 
 ### Dobrze wiedzieć
 
-- Temperatura pochodzi z czujnika wewnątrz układu Pico, więc zwykle jest wyższa niż w pokoju.
+- Temperatura pochodzi z czujnika wewnątrz układu Pico, więc zwykle jest wyższa niż w pokoju. (w przyszłości dodam zewn. moduł)
 - Kwadracik Wi-Fi jest zielony po połączeniu i bursztynowy bez połączenia.
 - Po utracie sieci zegar liczy czas dalej, ale po restarcie znów potrzebuje internetu.
 - Podczas synchronizacji animacja może się na chwilę zatrzymać.
@@ -233,7 +233,7 @@ To add a third clock, create a file with these functions and add its name to `CL
 
 ### Good to know
 
-- The temperature comes from the sensor inside the Pico's chip, so it usually reads higher than the room.
+- The temperature comes from the sensor inside the Pico's chip, so it usually reads higher than the room. (I will add external module in future)
 - The Wi-Fi square is green when connected and amber when not.
 - If the network drops, the clock keeps time, but it needs internet again after a restart.
 - The animation may pause briefly during a time sync.
