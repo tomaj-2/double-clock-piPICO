@@ -101,8 +101,6 @@ Aby dodać trzeci zegar, utwórz plik z tymi funkcjami i dopisz jego nazwę do `
 3. Skopiuj wszystkie pięć plików `.py` do głównego katalogu Pico, na przykład w Thonny.
 4. Uruchom Pico ponownie. Po połączeniu z siecią pojawi się zegar z pomocnikami Mikołaja.
 
-**Nie publikuj `secrets.py`.** Dodaj go do `.gitignore`, bo zawiera hasło do Wi-Fi.
-
 ### Piny
 
 | Funkcja | GPIO |
@@ -223,8 +221,6 @@ To add a third clock, create a file with these functions and add its name to `CL
 
 3. Copy all five `.py` files to the root directory of the Pico, for example with Thonny.
 4. Restart the Pico. Once it is online, the Santa's helpers clock appears.
-
-**Do not publish `secrets.py`.** Add it to `.gitignore`, because it contains your Wi-Fi password.
 
 ### Pins
 
